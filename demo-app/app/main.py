@@ -82,6 +82,7 @@ def list_scenario_a_docs() -> dict:
                 "department": d.department,
                 "classification": d.classification,
                 "allowed_roles": d.allowed_roles,
+                "content": d.content,
                 "tags": d.tags,
             }
             for d in docs
